@@ -8,12 +8,16 @@ def add_task(task):
     tasks.append(task)
 
 # Step 3: View/Print tasks
-
+def show_tasks():
+    for i, task in enumerate(tasks, start=1):
+        print(f"{i}. {task}")
 # Step 4: Delete a task
-
+# def del_task(task):
+#     tasks.pop(task)
 
 # Step 5: Mark task complete
-
+# def Mark_Complete(task):
+#     tasks[task] = tasks[task] +str
 
 # Step 6: Save/load tasks (extra stretch for today)
 
