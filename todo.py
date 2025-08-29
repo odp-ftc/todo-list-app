@@ -11,13 +11,14 @@ def add_task(task):
 def show_tasks():
     for i, task in enumerate(tasks, start=1):
         print(f"{i}. {task}")
-# Step 4: Delete a task
-# def del_task(task):
-#     tasks.pop(task)
 
-# Step 5: Mark task complete
-# def Mark_Complete(task):
-#     tasks[task] = tasks[task] +str
+#Step 4: Delete a task
+def del_task(taskVal):
+    tasks.pop(taskVal-1)
+
+#Step 5: Mark task complete
+# def Mark_Complete(taskVal):
+#     tasks[taskVal-1] = tasks[taskVal-1] + str("(complete)")
 
 # Step 6: Save/load tasks (extra stretch for today)
 
@@ -26,7 +27,10 @@ def show_tasks():
 if __name__ == "__main__":
     add_task("Finish Cyber 201 assignment")
     add_task("Push code to GitHub")
-    view_tasks()
-    mark_complete(0)
-    view_tasks()
-    save_tasks()
+    show_tasks()
+    del_task(0)
+    show_tasks()
+    #view_tasks()
+    #mark_complete(0)
+    #view_tasks()
+    #save_tasks()
