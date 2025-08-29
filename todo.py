@@ -14,11 +14,13 @@ def show_tasks():
 
 #Step 4: Delete a task
 def del_task(taskVal):
-    tasks.pop(taskVal-1)
+    tasks.pop(taskVal)
+    print(f"Deleted: {taskVal}")
 
 #Step 5: Mark task complete
-# def Mark_Complete(taskVal):
-#     tasks[taskVal-1] = tasks[taskVal-1] + str("(complete)")
+def Mark_Complete(taskVal):
+    print(f"{tasks[taskVal]} marked complete")
+    tasks[taskVal] = tasks[taskVal] + str(" [Complete]")
 
 # Step 6: Save/load tasks (extra stretch for today)
 
